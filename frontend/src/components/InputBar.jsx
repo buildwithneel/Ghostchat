@@ -198,7 +198,7 @@ export default function InputBar({
           
           <button 
             type="button"
-            onClick={onOpenUpload}
+            onClick={() => onOpenUpload(null)}
             className="p-2 sm:p-3 text-slate-500 hover:text-indigo-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-indigo-400 dark:hover:bg-slate-800 rounded-full transition-colors shrink-0 group relative"
             title="Upload File"
           >
