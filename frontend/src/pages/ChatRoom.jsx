@@ -239,7 +239,7 @@ export default function ChatRoom() {
   };
 
   const handleOpenUpload = (file = null) => {
-    setUploadFile(file || null);
+    setUploadFile(file instanceof File ? file : null);
     setShowUploadModal(true);
   };
 
